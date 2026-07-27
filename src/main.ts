@@ -1,11 +1,10 @@
 import './style.css'
 
-const clear = document.querySelector("#clear");
-const form = document.querySelector("form");
+const clear = document.querySelector("#clear")!;
+const form = document.querySelector("form")!;
 const mortgageAmount = document.querySelector("#mortgage-amount") as HTMLInputElement;
 const mortgageTerm = document.querySelector("#mortgage-term") as HTMLInputElement;
 const interestRate = document.querySelector("#interest-rate") as HTMLInputElement;
-const mortgageType = document.querySelector("#mortgage-type");
 const repayment = document.querySelector("#repayment") as HTMLInputElement;
 const interest = document.querySelector("#interest") as HTMLInputElement;
 const mortgageAmountError = document.querySelector("#mortgage-amount-error") as HTMLElement;
@@ -14,8 +13,8 @@ const interestRateError = document.querySelector("#interest-rate-error") as HTML
 const mortgageTypeError = document.querySelector("#mortgage-type-error") as HTMLElement;
 const resultsEmpty = document.querySelector("#results-empty") as HTMLElement;
 const resultsComplete = document.querySelector("#results-complete") as HTMLElement;
-const monthlyRepaymentValue = document.querySelector("#monthly-repayment-value");
-const totalRepaymentValue = document.querySelector("#total-repayment-value");
+const monthlyRepaymentValue = document.querySelector("#monthly-repayment-value")!;
+const totalRepaymentValue = document.querySelector("#total-repayment-value")!;
 const repaymentBox = document.querySelector("#repayment-box") as HTMLElement;
 const interestBox = document.querySelector("#interest-box") as HTMLElement;
 
