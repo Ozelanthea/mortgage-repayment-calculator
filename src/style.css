@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+    --font-jakarta: "Plus Jakarta Sans", sans-serif;
+    --color-lime: oklch(85.864% 0.1767 110.681);
+    --color-red: oklch(57.754% 0.20188 28.901);
+    --color-white: oklch(100% 0.00011 271.152);
+    --color-slate-100: oklch(95.524% 0.02176 235.164);
+    --color-slate-300: oklch(78.295% 0.05085 236.392);
+    --color-slate-500: oklch(64.382% 0.05403 229.7);
+    --color-slate-700: oklch(51.978% 0.04478 230.387);
+    --color-slate-900: oklch(29.104% 0.04539 235.484);
+}
+
+/* Chrome, Safari, Edge */
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+/* Firefox */
+input[type="number"] {
+    -moz-appearance: textfield;
+}
